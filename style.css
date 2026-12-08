@@ -1,0 +1,10 @@
+html, body { /* 選取 html 與 body 根元素 */
+  margin: 0; /* 清除預設外邊距 */
+  padding: 0; /* 清除預設內邊距 */
+  overflow: hidden; /* 隱藏捲軸，避免滾輪縮放或拖曳時畫面捲動 */
+  background-color: #74d4f7; /* 設定預設背景顏色 */
+} /* 結束 html, body 樣式設定 */
+
+canvas { /* 選取所有畫布元素 */
+  display: block; /* 將畫布設為區塊元素以消除下方空白間隙 */
+} /* 結束 canvas 樣式設定 */
